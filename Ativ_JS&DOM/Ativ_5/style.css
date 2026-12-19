@@ -1,0 +1,12 @@
+h1 {
+    color: blue;
+    margin: 0;
+}
+
+.card {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0;
+    padding-left: 10px;
+}

@@ -1,0 +1,11 @@
+body {
+    background-color: #f2f2f2;
+}
+
+#indicador {
+    width: 100px;
+    height: 100px;
+    background-color: gray;
+    border-radius: 50%;
+    margin: 20px;
+}
